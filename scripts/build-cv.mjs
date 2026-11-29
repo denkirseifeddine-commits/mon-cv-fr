@@ -28,17 +28,17 @@ const CV = [
     {
         html: 'cv.html',
         fichier: 'cv-seif-eddine-denkir',
-        titre: 'CV — Seif Eddine Denkir',
+        titre: 'CV Seif Eddine Denkir',
     },
     {
         html: 'cv-chef-de-projet.html',
         fichier: 'cv-chef-de-projet-seif-eddine-denkir',
-        titre: 'CV Chef de projet — Seif Eddine Denkir',
+        titre: 'CV Seif Eddine Denkir',
     },
     {
         html: 'cv-commercial.html',
         fichier: 'cv-commercial-seif-eddine-denkir',
-        titre: 'CV Relation client & communication — Seif Eddine Denkir',
+        titre: 'CV Seif Eddine Denkir',
     },
 ];
 
